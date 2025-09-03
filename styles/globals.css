@@ -1,0 +1,97 @@
+:root {
+  --bg: #0f1724; /* dark slate */
+  --panel: #0b1220;
+  --muted: #9aa4b2;
+  --accent: #60a5fa;
+  --text: #e6eef6;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#__next {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto,
+    "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--text);
+}
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 320px;
+  border-right: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 20px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+}
+.content {
+  flex: 1;
+  padding: 32px;
+  max-width: 900px;
+}
+.search {
+  margin-bottom: 12px;
+}
+.doc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.doc-list li {
+  padding: 8px 6px;
+  border-radius: 6px;
+}
+.doc-list li.active {
+  background: rgba(96, 165, 250, 0.08);
+}
+.doc-list li.active a {
+  color: var(--accent);
+}
+.doc-list li a {
+  color: var(--text);
+  text-decoration: none;
+}
+.doc-list li:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+.title {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+.meta {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.doc-desc {
+  color: var(--muted);
+  font-size: 14px; /* slightly larger description */
+  margin-top: 4px;
+}
+
+.header-space {
+  margin-top: 64px;
+}
+
+.markdown {
+  line-height: 1.7;
+  color: var(--text);
+}
+.markdown h1 {
+  font-size: 32px;
+}
+.markdown h2 {
+  font-size: 24px;
+}
+.markdown pre {
+  background: #071029;
+  padding: 12px;
+  border-radius: 6px;
+  overflow: auto;
+}
